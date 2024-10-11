@@ -1,7 +1,7 @@
 = Sucé-sur-Erdre =
 
 Sucé-sur-Erdre est une commune française situé au nord de Nante dans la Région du pays de la Loire, dans le departement de la Loire-Atlantique. Elle est traversée par l'Erdre, une rivière qui s'étend sur 97,5 kilomètres avant de se jeter dans la Loire. Elle a une superficie de 41,33 kilomètres carrés et est connecté par route (D69, D49, D37) ainsi que par un port plaisance fluviale (L'Erdre).
-
+<br>
 <center>
 <img style="margin:auto" src="https://github.com/user-attachments/assets/a2a6b271-d03f-4e51-9d73-48e9ddda877c" alt="Sucé-sur-Erdre" width="500" height="600"/>
 </center>
