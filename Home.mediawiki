@@ -15,6 +15,8 @@ Comme toute commune qui se respect Sucé-sur-Erdre a un logo et le voici :
 <img style="margin:auto" src="http://suce-sur-erdre.fr/wp-content/uploads/2022/09/cropped-Logotype-Suce%CC%81-sur-Erdre.jpg" alt="Sucé-sur-Erdre" width="500" height="600"/>
 </center>
 
+=Blason de la ville=
+
 <center>
 <img style="margin:auto" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Blason_ville_fr_Suc%C3%A9-sur-Erdre_%28Loire-Atlantique%29.svg/65px-Blason_ville_fr_Suc%C3%A9-sur-Erdre_%28Loire-Atlantique%29.svg.png" alt="Sucé-sur-Erdre" width="500" height="600"/>
 </center>
