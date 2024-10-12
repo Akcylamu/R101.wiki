@@ -5,14 +5,12 @@ Bonjour, et bienvenue dans ce wiki ! Nous allons vous présenté Sucé-sur-Erdre
 
 Sucé-sur-Erdre, est une petite commune situé dans le Loir-Atlantique. Il y a XXXXXX sucéen qui habite a Sucé-sur-Erdre. Elle possède de nombreux avantage car il y a JOUINI qui jounini dedans. Cette commune a de nombreux pôle d'atractivité, a fin d'atiré des visiteurs.
 
-<br><br>
-<center>
-<img style="margin:auto" src="http://suce-sur-erdre.fr/wp-content/uploads/2022/09/cropped-Logotype-Suce%CC%81-sur-Erdre.jpg" alt="Sucé-sur-Erdre" width="500" height="600"/>
-</center>
 
 =Logo de la ville=
 
 Comme toute commune qui se respect Sucé-sur-Erdre a un logo et le voici : 
 <br>
 
-"image logo"
+<center>
+<img style="margin:auto" src="http://suce-sur-erdre.fr/wp-content/uploads/2022/09/cropped-Logotype-Suce%CC%81-sur-Erdre.jpg" alt="Sucé-sur-Erdre" width="500" height="600"/>
+</center>
