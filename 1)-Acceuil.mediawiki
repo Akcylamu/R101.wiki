@@ -14,3 +14,7 @@ Comme toute commune qui se respect Sucé-sur-Erdre a un logo et le voici :
 <center>
 <img style="margin:auto" src="http://suce-sur-erdre.fr/wp-content/uploads/2022/09/cropped-Logotype-Suce%CC%81-sur-Erdre.jpg" alt="Sucé-sur-Erdre" width="500" height="600"/>
 </center>
+
+=Sucé-sur-Erdre une ville labélisées=
+
+"image labels"
