@@ -22,17 +22,17 @@ Comme toute commune qui se respect Sucé-sur-Erdre a un logo et le voici :
 </center>
 
 <center>
-<img style="https://suce-sur-erdre.fr/wp-content/uploads/2024/09/lpo_logotype_loire_atlantique-1175x1536-1.jpg" alt="Sucé-sur-Erdre" width="500" height="600"/>
+<img style="margin:auto" src="https://suce-sur-erdre.fr/wp-content/uploads/2024/09/lpo_logotype_loire_atlantique-1175x1536-1.jpg" alt="Sucé-sur-Erdre" width="500" height="600"/>
 </center>
 
 <center>
-<img style="https://suce-sur-erdre.fr/wp-content/uploads/2024/09/accueil-velo.png" width="500" height="600"/>
+<img style="margin:auto" src="https://suce-sur-erdre.fr/wp-content/uploads/2024/09/accueil-velo.png" width="500" height="600"/>
 </center>
 
 <center>
-<img style="https://suce-sur-erdre.fr/wp-content/uploads/2024/09/ville-5-2024.png" width="500" height="600"/>
+<img style="margin:auto" src="https://suce-sur-erdre.fr/wp-content/uploads/2024/09/ville-5-2024.png" width="500" height="600"/>
 </center>
 
 <center>
-<img style="https://suce-sur-erdre.fr/wp-content/uploads/2024/09/3-flammesune_4646f5cf0863e10de1cdf45b2a19db74.jpg" width="500" height="600"/>
+<img style="margin:auto" src="https://suce-sur-erdre.fr/wp-content/uploads/2024/09/3-flammesune_4646f5cf0863e10de1cdf45b2a19db74.jpg" width="500" height="600"/>
 </center>
