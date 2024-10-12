@@ -9,13 +9,14 @@ Sucé-sur-Erdre, est une petite commune situé dans le Loir-Atlantique. Il y a 7
 =Logo de la ville=
 
 Comme toute commune qui se respect Sucé-sur-Erdre a un logo et le voici : 
-<br>
 
 <center>
 <img style="margin:auto" src="http://suce-sur-erdre.fr/wp-content/uploads/2022/09/cropped-Logotype-Suce%CC%81-sur-Erdre.jpg" alt="Sucé-sur-Erdre" width="500" height="600"/>
 </center>
 
 =Blason de la ville=
+
+En plus d'un logo, elle a une présence historique représenté par son blason :
 
 <center>
 <img style="margin:auto" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Blason_ville_fr_Suc%C3%A9-sur-Erdre_%28Loire-Atlantique%29.svg/65px-Blason_ville_fr_Suc%C3%A9-sur-Erdre_%28Loire-Atlantique%29.svg.png" alt="Sucé-sur-Erdre" width="500" height="600"/>
@@ -24,7 +25,7 @@ Comme toute commune qui se respect Sucé-sur-Erdre a un logo et le voici :
 =Sucé-sur-Erdre une ville labélisées=
 
 La ville possède plusieurs labels :
-<br>
+
 <center>
 <img style="margin:auto" src="https://suce-sur-erdre.fr/wp-content/uploads/2024/09/commune-touristique-e1725894933186.jpg" alt="Sucé-sur-Erdre" width="500" height="600"/>
 </center>
