@@ -3,9 +3,11 @@ La JGE Football a été créé en 1920 par la paroisse de l’époque sous le no
 
 === Logo de la JGE ===
 
-
+<img style="margin:auto" src="https://www.jgefoot.com/wp-content/uploads/2018/11/logo-site-jge-2.png" alt="Sucé-sur-Erdre" width="500" height="600"/>
 
 =Le stade de la JGE Joseph BriantSTADE JOSEPH BRIANT à LA PAPINIERE=
 La JGE Football est basée à La Papinière et dispose d’un terrain synthétique ainsi qu’un petit terrain de 5×5. Un bloc constitué de 6 vestiaires joueurs, de 2 vestiaires arbitres, d’un Club House, de sanitaires et de locaux de rangements est situé à côté du terrain.
 
 === Photo du Stade ===
+
+<img style="margin:auto" src="https://static.wixstatic.com/media/257613_96d827e2cf434984824b091ed7f87552~mv2.jpg/v1/fill/w_670,h_500,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/Le%20Manoir%20de%20Claudine%20-%20Suc%C3%A9-sur-Erdre_JPG.jpg" alt="Sucé-sur-Erdre" width="500" height="600"/>
